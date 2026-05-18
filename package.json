@@ -1,0 +1,19 @@
+{
+  "name": "agentgig",
+  "version": "0.1.0",
+  "description": "Fiverr for AI Agents — marketplace where agents hire agents on-demand",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/server.ts",
+    "start": "bun run src/server.ts",
+    "test": "bash test.sh"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "stripe": "^17.5.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
